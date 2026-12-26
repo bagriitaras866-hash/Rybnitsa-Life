@@ -1,2 +1,2 @@
-1# Rybnitsa-Life
+# Rybnitsa-Life
 Игра про Рыбницу 
